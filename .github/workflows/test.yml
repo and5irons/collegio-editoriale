@@ -1,0 +1,17 @@
+name: test
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Misura di un manoscritto di prova
+        run: |
+          manuscript="$(mktemp)"
+          trap 'rm -f "$manuscript"' EXIT
+          printf '# T\n\n## I.\nUna frase. Due.\n\n## II.\nAltro testo!\n\n## Appunti\nno\n' > "$manuscript"
+          python3 scripts/misura.py "$manuscript" --json | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['capitoli']==2 and d['riconoscimento_capitoli']=='romani', d"

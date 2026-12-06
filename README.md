@@ -118,4 +118,4 @@ cosa è risolto e cosa è nuovo.
 - `scripts/misura.py` — la misura della Fase 0, sola lettura.
 - `dist/SKILL.single.md` — tutto in un file solo, per caricarla su Claude (app e web).
 
-Licenza MIT (vedi `LICENSE` nella cartella principale).
+Licenza [MIT](LICENSE).
