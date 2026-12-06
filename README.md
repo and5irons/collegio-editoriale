@@ -113,9 +113,19 @@ Senza agenti paralleli i ruoli girano uno alla volta, e il referto lo dichiara i
 **Secondo giro.** Sulla versione corretta si rilanciano solo i ruoli toccati dagli interventi; il referto indica
 cosa è risolto e cosa è nuovo.
 
+## Installazione
+
+**Claude Code** (tutti i progetti):
+```bash
+git clone https://github.com/and5irons/collegio-editoriale.git ~/collegio-editoriale
+mkdir -p ~/.claude/skills && ln -s ~/collegio-editoriale ~/.claude/skills/collegio-editoriale
+```
+**Codex**: stesso link simbolico in `~/.agents/skills/` (o in `.agents/skills/` del progetto).
+**Claude (app e web)**: carica `dist/SKILL.single.md`, rinominato `SKILL.md`.
+
 ## File
 - `SKILL.md` — le istruzioni della skill.
 - `scripts/misura.py` — la misura della Fase 0, sola lettura.
 - `dist/SKILL.single.md` — tutto in un file solo, per caricarla su Claude (app e web).
 
-Licenza MIT (vedi `LICENSE` nella cartella principale).
+Licenza MIT, vedi [`LICENSE`](LICENSE).

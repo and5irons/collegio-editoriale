@@ -1,0 +1,11 @@
+name: test
+on: [push, pull_request]
+jobs:
+  misura:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: misura.py su un manoscritto di prova
+        run: |
+          printf '# T\n\n## I.\nUna frase. Due.\n\n## II.\nAltro testo!\n\n## Appunti\nno\n' > /tmp/m.md
+          python3 scripts/misura.py /tmp/m.md --json | python3 -c "import json,sys; d=json.load(sys.stdin); assert d['capitoli']==2 and d['riconoscimento_capitoli']=='romani', d"
