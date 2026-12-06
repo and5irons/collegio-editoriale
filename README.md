@@ -6,6 +6,30 @@ e restituisce **un referto unico**: dove concordano, dove si contraddicono, qual
 **Solo revisione.** Il collegio legge, misura e giudica: non scrive file, non modifica il testo, non riscrive.
 Le decisioni restano all'autore.
 
+## Esempio d'uso
+
+Hai una prima bozza di romanzo e vuoi capire dove cala il ritmo e se la cronologia
+dei personaggi regge. Dopo aver [installato la skill](#installazione), allega il
+manoscritto o apri la cartella che lo contiene. Il collegio restituisce un referto
+unico con i capitoli da rivedere, le divergenze tra i lettori e le incongruenze da
+verificare.
+
+### Prompt da copiare
+
+Sostituisci `romanzo.md` con il nome del tuo manoscritto.
+
+```text
+Usa la skill collegio-editoriale per leggere romanzo.md e restituiscimi un referto
+unico in chat. Prima misura il manoscritto, poi fai lavorare i lettori nei loro ruoli.
+
+Concentrati sul ritmo dei capitoli centrali e sulla coerenza di età, date e luoghi.
+Per ogni rilievo indica il capitolo o il passaggio e la prova che lo sostiene.
+Segnala quali fatti sono verificati e quali restano da verificare.
+
+Metti in evidenza i giudizi su cui i lettori divergono e chiudi con le tre priorità
+per la prossima revisione. Lascia a me le modifiche al manoscritto.
+```
+
 ## Perché un collegio
 Un parere solo è un'opinione; sei pareri uguali sono un'opinione ripetuta. Il collegio funziona perché i lettori
 **hanno obiettivi in conflitto**: chi valuta il mercato non ragiona come chi valuta la frase, il lettore ostile ha il
